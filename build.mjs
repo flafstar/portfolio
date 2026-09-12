@@ -12,7 +12,7 @@ const DECK = new URL('./deck/', import.meta.url);
 // TODO: your real email — feeds the contact buttons, the copy button and the PDF.
 const EMAIL = 'jevgenijs.sokolovs0@gmail.com';
 // TODO: your live site address once it's published (shown in the PDF). Leave '' to hide.
-const SITE_URL = 'https://sokorobuefugeni-sys.github.io/portfolio/';
+const SITE_URL = 'https://flafstar.github.io/portfolio/';
 const VIVIVIT = 'https://www.vivivit.com/sokorobuefugeni';
 const STEAM = 'https://store.steampowered.com/app/4986250/MOCHIKA_AND_THE_SEVEN_PASTRY_SINS/';
 
