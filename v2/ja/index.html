@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="ja" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zen（ソコロブ・エフゲニー）｜ゲームUIデザイナー・大阪</title>
+<meta name="description" content="大阪のゲームUIデザイナー。RPG『モチカと七つの菓罪』の全画面UIのケーススタディ（解説付き画面・制作過程・デザインシステム）と、5年以上の商業デザイン作品。">
+<meta name="theme-color" content="#04060c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Zen（ソコロブ・エフゲニー）｜ゲームUIデザイナー・大阪">
+<meta property="og:description" content="大阪のゲームUIデザイナー。RPG『モチカと七つの菓罪』の全画面UIのケーススタディ（解説付き画面・制作過程・デザインシステム）と、5年以上の商業デザイン作品。">
+<meta property="og:image" content="../assets/s-main-ja.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="../">
+<link rel="alternate" hreflang="ja" href="./">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%2304060c'/%3E%3Cpath fill='%239fd0ff' d='M10.59 2.6A9.5 9.5 0 1 0 21.17 14.5A8 8 0 0 1 10.59 2.6Z'/%3E%3Cpath fill='%239fd0ff' d='M19.5 3C19.7 4.9 20.1 5.3 22 5.5C20.1 5.7 19.7 6.1 19.5 8C19.3 6.1 18.9 5.7 17 5.5C18.9 5.3 19.3 4.9 19.5 3Z'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="../assets/m-battle.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=M+PLUS+1:wght@400;500&family=Shippori+Mincho+B1:wght@700;800&family=Teko:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Jevgenijs Sokolovs","alternateName":["Zen","ソコロブ・エフゲニー"],"jobTitle":"Game UI Designer","address":{"@type":"PostalAddress","addressLocality":"Osaka","addressCountry":"JP"},"knowsLanguage":["ru","lv","en","ja"],"sameAs":["https://www.vivivit.com/sokorobuefugeni"]}</script>
+<script>document.documentElement.classList.replace('no-js', 'js')</script>
+<script src="../main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#mochika">作品へスキップ</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Zen">ZEN<svg class="moon" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true"><path fill="currentColor" d="M10.59 2.6A9.5 9.5 0 1 0 21.17 14.5A8 8 0 0 1 10.59 2.6Z"/><path fill="currentColor" d="M19.5 3C19.7 4.9 20.1 5.3 22 5.5C20.1 5.7 19.7 6.1 19.5 8C19.3 6.1 18.9 5.7 17 5.5C18.9 5.3 19.3 4.9 19.5 3Z"/></svg></a>
+    <nav class="nav" aria-label="メイン">
+      <a href="#mochika">モチカ</a>
+      <a href="#process">制作過程</a>
+      <a href="#commercial">商業デザイン</a>
+      <a href="#about">プロフィール</a>
+      <div class="lang" aria-label="Language">
+        <a href="../" lang="en" hreflang="en">EN</a><a aria-current="true" lang="ja">JP</a>
+      </div>
+      <a class="nav-cta" href="#contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="rail" aria-label="セクション">
+  <a href="#mochika"><b>01</b><span>モチカ</span></a>
+  <a href="#commercial"><b>02</b><span>商業デザイン</span></a>
+  <a href="#about"><b>03</b><span>プロフィール</span></a>
+</nav>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="wrap portfolio-entry">
+    <div class="entry-intro"><div><p class="eyebrow">ソコロブ・エフゲニー（Zen）· ゲームUIデザイナー · 大阪</p><h1>ゲームの世界に<br><em>溶け込む</em>UIを。</h1></div><p>Steamで体験版配信中のRPG<strong>『モチカと七つの菓罪』</strong>の全画面UIを担当。商業デザインの実務経験5年以上。</p></div>
+    <div class="category-covers">
+      <a href="#mochika" class="category-cover game-cover"><div class="cover-image"><img src="../assets/s-main-ja.jpg" alt="Mochika" width="1232" height="706" fetchpriority="high"></div><div class="cover-caption"><div><span class="cover-kicker">01 / GAME INTERFACES</span><h2>モチカ</h2><p>ゲームUI・制作過程・Steamアセット</p></div><span class="cover-arrow" aria-hidden="true">↗</span></div></a>
+      <a href="#commercial" class="category-cover graphic-cover"><div class="cover-image graphic-composition"><img src="../assets/cw-autumn-t.jpg" alt="秋のスイーツビュッフェのポスター"><img src="../assets/cw-pxrge-t.jpg" alt="クラブイベントの告知ビジュアル"></div><div class="cover-caption"><div><span class="cover-kicker">02 / VISUAL COMMUNICATION</span><h2>グラフィックデザイン</h2><p>広告・メニュー・空間ビジュアル</p></div><span class="cover-arrow" aria-hidden="true">↗</span></div></a>
+    </div>
+    <div class="entry-footer"><p class="status">ゲームUIデザイナー職を希望（大阪・関西／リモート可）・就労ビザ保有</p><div class="entry-links"><a href="#contact">お問い合わせ →</a><a href="../Zen_Portfolio_JA.pdf" target="_blank" rel="noopener">PDFポートフォリオ ↓</a></div></div>
+  </section>
+
+  <!-- 01 MOCHIKA -->
+  <section id="mochika" class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-n">01</span>
+        <div>
+          <p class="eyebrow">ケーススタディ · ゲームUI</p>
+          <h2>モチカと七つの菓罪</h2>
+          <p class="jp-sub">Mochika &amp; the Seven Pastry Sins</p>
+        </div>
+      </div>
+
+      <dl class="brief reveal">
+        <div><dt>作品</dt><dd>RPGツクールMZ製のダークファンタジーRPG。<strong>かわいい見た目に、重いテーマ。</strong></dd></div>
+        <div><dt>担当</dt><dd><strong>UIデザインを一人で担当</strong>——全画面・カットイン・英語ロゴ・Steam素材のレイアウト。開発者がゲームに実装。キャラクターイラストと一部のアイコンは、開発者の方針によりAI生成。</dd></div>
+        <div><dt>制約</dt><dd><strong>816 × 624</strong>固定、戦闘レイアウトはプラグイン仕様に依存。</dd></div>
+        <div><dt>結果</dt><dd><a href="https://store.steampowered.com/app/4986250/MOCHIKA_AND_THE_SEVEN_PASTRY_SINS/" target="_blank" rel="noopener"><strong>Steam無料体験版に実装済み</strong> ↗</a> · 2026。2026年6〜9月、Photoshop・Illustrator・Figmaで制作（本業と並行）。</dd></div>
+      </dl>
+
+      <div class="block">
+        <div class="sub-h reveal"><h3>主要画面の解説</h3><p>カーソルで拡大 · 番号で解説</p></div>
+        <article class="anno reveal">
+          <figure class="anno-fig">
+            <button class="frame" type="button" data-zoom data-group="anno" data-full="../assets/m-battle.jpg" data-caption="モチカ — バトル"><img src="../assets/m-battle.jpg" alt="バトル — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button>
+            <div class="pins" aria-hidden="true"><span class="pin" data-n="1" style="left:24.51%;top:40.06%">1</span><span class="pin" data-n="2" style="left:38.48%;top:58.65%">2</span><span class="pin" data-n="3" style="left:65.20%;top:84.29%">3</span></div>
+          </figure>
+          <div class="anno-text">
+            <p class="anno-k">Screen 01</p>
+            <h4>バトル</h4>
+            <p class="anno-lead">プレイヤーが最も長く見る画面。ひと目で読めることが最優先。</p>
+            <ol class="anno-notes">
+              <li data-n="1"><b>1</b><span>メインメニューと同じコマンド列。ゲーム全体で操作をひとつに。</span></li>
+              <li data-n="2"><b>2</b><span>状態異常はアイコンでひと目で。詳細はツールチップだけに。</span></li>
+              <li data-n="3"><b>3</b><span>変身はチャージまでロック。解放後は画面で一番大きな数字に。</span></li>
+            </ol>
+          </div>
+        </article>
+        <article class="anno flip reveal">
+          <figure class="anno-fig">
+            <button class="frame" type="button" data-zoom data-group="anno" data-full="../assets/m-card.jpg" data-caption="モチカ — カード図鑑"><img src="../assets/m-card.jpg" alt="カード図鑑 — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button>
+            <div class="pins" aria-hidden="true"><span class="pin" data-n="1" style="left:3.92%;top:13.14%">1</span><span class="pin" data-n="2" style="left:69.36%;top:11.54%">2</span><span class="pin" data-n="3" style="left:66.42%;top:59.94%">3</span></div>
+          </figure>
+          <div class="anno-text">
+            <p class="anno-k">Screen 02</p>
+            <h4>カード図鑑</h4>
+            <p class="anno-lead">カードイラストはこのゲーム最大の魅力。それを見せるための画面。</p>
+            <ol class="anno-notes">
+              <li data-n="1"><b>1</b><span>入手済みはイラスト、未入手は裏面。収集状況がひと目で。</span></li>
+              <li data-n="2"><b>2</b><span>イラストこそが報酬。プレビューに最大の面積を。</span></li>
+              <li data-n="3"><b>3</b><span>効果は太字、フレーバーは明朝＋引用符。ルールと物語を混ぜない。</span></li>
+            </ol>
+          </div>
+        </article>
+        <article class="anno reveal">
+          <figure class="anno-fig">
+            <button class="frame" type="button" data-zoom data-group="anno" data-full="../assets/m-equip.jpg" data-caption="モチカ — 装備"><img src="../assets/m-equip.jpg" alt="装備 — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button>
+            <div class="pins" aria-hidden="true"><span class="pin" data-n="1" style="left:2.21%;top:17.31%">1</span><span class="pin" data-n="2" style="left:18.38%;top:60.26%">2</span><span class="pin" data-n="3" style="left:52.45%;top:60.58%">3</span></div>
+          </figure>
+          <div class="anno-text">
+            <p class="anno-k">Screen 03</p>
+            <h4>装備</h4>
+            <p class="anno-lead">「今の装備より良いか？」に答えるための画面。</p>
+            <ol class="anno-notes">
+              <li data-n="1"><b>1</b><span>選択中のスロットは、コマンドボタンと同じ光の表現。</span></li>
+              <li data-n="2"><b>2</b><span>カード枠：イラスト＝装備中、✦＝空き、鍵＝未解放。</span></li>
+              <li data-n="3"><b>3</b><span>装備で変わる2つの数値だけを、変更前 → 後の矢印で。</span></li>
+            </ol>
+          </div>
+        </article>
+      </div>
+
+      <div class="block" id="process">
+        <div class="sub-h reveal"><h3>制作過程</h3><p>完成までの道のり</p></div>
+        <article class="story reveal">
+          <h4>バトル — ワイヤーフレームから実装まで</h4>
+          <div class="steps" style="--n:4">
+            <figure><button class="frame" type="button" data-zoom data-group="process" data-full="../assets/p-battle-wa.jpg" data-caption="バトル — ワイヤーフレームから実装まで · ワイヤーA — シネマティック"><img src="../assets/p-battle-wa.jpg" alt="ワイヤーA — シネマティック — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption><b>01</b>ワイヤーA — シネマティック</figcaption></figure>
+            <figure><button class="frame" type="button" data-zoom data-group="process" data-full="../assets/p-battle-wb.jpg" data-caption="バトル — ワイヤーフレームから実装まで · ワイヤーB — メニュー型"><img src="../assets/p-battle-wb.jpg" alt="ワイヤーB — メニュー型 — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption><b>02</b>ワイヤーB — メニュー型</figcaption></figure>
+            <figure><button class="frame" type="button" data-zoom data-group="process" data-full="../assets/p-battle-v1.jpg" data-caption="バトル — ワイヤーフレームから実装まで · v1 — 表情アイコンあり"><img src="../assets/p-battle-v1.jpg" alt="v1 — 表情アイコンあり — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption><b>03</b>v1 — 表情アイコンあり</figcaption></figure>
+            <figure><button class="frame" type="button" data-zoom data-group="process" data-full="../assets/m-battle.jpg" data-caption="バトル — ワイヤーフレームから実装まで · 実装版"><img src="../assets/m-battle.jpg" alt="実装版 — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption><b>04</b>実装版</figcaption></figure>
+          </div>
+          <p class="story-note">最初に2つのワイヤーフレームを検討。戦闘プラグインがコマンドを左に置くためB案を採用し、メインメニューも合わせました。v1の表情アイコンはトーンに対してコミカルすぎたため削除。</p>
+          <blockquote class="quote"><p class="q-label">開発者の反応</p>「めっちゃいいですね！反映します！」<cite>— 開発者（バトル画面の最終版に対して）</cite></blockquote>
+        </article>
+
+        <div class="iters-h reveal"><h4>Before / After</h4><p>ドラッグで比較</p></div>
+        <div class="iters">
+          <figure class="compare reveal">
+            <div class="frame cmp"><div class="cmp-in" style="--pos:50%">
+              <img src="../assets/m-menu.jpg" alt="メニュー — ゴールドのラフ → 氷の青の完成版 — 変更後" width="816" height="624" loading="lazy">
+              <img class="before" src="../assets/p-menu-1.jpg" alt="メニュー — ゴールドのラフ → 氷の青の完成版 — 変更前" width="816" height="624" loading="lazy">
+              <span class="handle" aria-hidden="true"></span>
+              <span class="tag l" aria-hidden="true">変更前</span><span class="tag r" aria-hidden="true">変更後</span>
+              <input type="range" min="0" max="100" value="50" aria-label="メニュー — ゴールドのラフ → 氷の青の完成版 — ドラッグで比較">
+            </div></div>
+            <figcaption><h5>メニュー — ゴールドのラフ → 氷の青の完成版</h5><p>「もっと幻想的に」を受けて配色を氷の青へ。空いていた中央にはステータスシートを配置。</p></figcaption>
+          </figure>
+          <figure class="compare reveal">
+            <div class="frame cmp"><div class="cmp-in" style="--pos:50%">
+              <img src="../assets/c-skill.jpg" alt="スキルカットイン — 技名入り → 共通フレーム — 変更後" width="816" height="624" loading="lazy">
+              <img class="before" src="../assets/p-cut-1.jpg" alt="スキルカットイン — 技名入り → 共通フレーム — 変更前" width="816" height="624" loading="lazy">
+              <span class="handle" aria-hidden="true"></span>
+              <span class="tag l" aria-hidden="true">変更前</span><span class="tag r" aria-hidden="true">変更後</span>
+              <input type="range" min="0" max="100" value="50" aria-label="スキルカットイン — 技名入り → 共通フレーム — ドラッグで比較">
+            </div></div>
+            <figcaption><h5>スキルカットイン — 技名入り → 共通フレーム</h5><p>技名を外して、全キャラクターの必殺技で使える共通フレームに。</p></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="sub-h reveal"><h3>デザインシステム</h3><p>なぜこのデザインなのか</p></div>
+        <div class="dec-grid">
+          <article class="dec frame reveal">
+            <p class="n">D-01</p><h4>ゴールドから、氷の青へ</h4><p>開発者の「もっと幻想的に」を受け、キービジュアルの氷の青で再構築。金は意味のある場所だけに。</p>
+            <div class="swatches" aria-hidden="true"><span style="background:#04060c"></span><span style="background:#152244"></span><span style="background:#3a6bb0"></span><span style="background:#6fb0ee"></span><span style="background:#9fd0ff"></span><span style="background:#e4ecff"></span></div>
+            <div class="hexes" aria-hidden="true"><span>04060C</span><span>152244</span><span>3A6BB0</span><span>6FB0EE</span><span>9FD0FF</span><span>E4ECFF</span></div>
+          </article>
+          <article class="dec frame reveal">
+            <p class="n">D-02</p><h4>4つの書体、4つの役割</h4><p>役割ごとに書体をひとつ。ラベルが文章に見えることはありません。</p>
+            <ul class="specimens">
+              <li><span class="s" style="font:800 20px var(--f-display)">モチカ</span><span class="r">Shippori Mincho<br>名前・見出し</span></li>
+              <li><span class="s" style="font:400 15px var(--f-body)">北の霊窟──三つの区画</span><span class="r">Zen Kaku Gothic<br>文章・会話</span></li>
+              <li><span class="s" style="font:500 15px var(--f-jp);letter-spacing:.08em">攻撃力　防御力</span><span class="r">M PLUS 1<br>HUDラベル</span></li>
+              <li><span class="s" style="font:500 26px/1 var(--f-num);letter-spacing:.04em">12,000 G · 245</span><span class="r">Teko<br>数値</span></li>
+            </ul>
+          </article>
+          <article class="dec frame reveal">
+            <p class="n">D-03</p><h4>ひとつのシステムで、全画面を</h4><p>全画面で同じフレーム・✦カーソル・ボタン・操作ガイド。操作は一度覚えれば済みます。</p>
+            <div class="chips"><span>フレーム</span><span>✦カーソル</span><span>ボタン状態</span><span>ゲージ</span><span>操作ガイド</span></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="sub-h reveal"><h3>全画面</h3><p>クリックで閲覧</p></div>
+        <div class="gallery reveal">
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/m-title.jpg" data-caption="モチカ — タイトル"><img src="../assets/m-title.jpg" alt="タイトル — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>タイトル</figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/m-field.jpg" data-caption="モチカ — フィールドHUD"><img src="../assets/m-field.jpg" alt="フィールドHUD — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>フィールドHUD</figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/m-menu.jpg" data-caption="モチカ — メインメニュー"><img src="../assets/m-menu.jpg" alt="メインメニュー — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>メインメニュー</figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/m-battle.jpg" data-caption="モチカ — バトル"><img src="../assets/m-battle.jpg" alt="バトル — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>バトル</figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/m-battle-skill.jpg" data-caption="モチカ — バトル（変身後・スキル）"><img src="../assets/m-battle-skill.jpg" alt="バトル（変身後・スキル） — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>バトル（変身後・スキル）</figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/m-battle-form.jpg" data-caption="モチカ — バトル（変身後）"><img src="../assets/m-battle-form.jpg" alt="バトル（変身後） — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>バトル（変身後）</figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/m-skills.jpg" data-caption="モチカ — スキル"><img src="../assets/m-skills.jpg" alt="スキル — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>スキル</figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/m-equip.jpg" data-caption="モチカ — 装備"><img src="../assets/m-equip.jpg" alt="装備 — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>装備</figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/m-card.jpg" data-caption="モチカ — カード図鑑"><img src="../assets/m-card.jpg" alt="カード図鑑 — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>カード図鑑</figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/m-shop.jpg" data-caption="モチカ — ショップ"><img src="../assets/m-shop.jpg" alt="ショップ — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>ショップ</figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/m-map.jpg" data-caption="モチカ — ワールドマップ"><img src="../assets/m-map.jpg" alt="ワールドマップ — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>ワールドマップ</figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/m-map-go.jpg" data-caption="モチカ — マップ（移動確認）"><img src="../assets/m-map-go.jpg" alt="マップ（移動確認） — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>マップ（移動確認）</figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/m-dialog.jpg" data-caption="モチカ — 会話"><img src="../assets/m-dialog.jpg" alt="会話 — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>会話</figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/m-options.jpg" data-caption="モチカ — オプション"><img src="../assets/m-options.jpg" alt="オプション — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>オプション</figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/m-save.jpg" data-caption="モチカ — セーブ"><img src="../assets/m-save.jpg" alt="セーブ — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>セーブ</figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/m-gameover.jpg" data-caption="モチカ — ゲームオーバー"><img src="../assets/m-gameover.jpg" alt="ゲームオーバー — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>ゲームオーバー</figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/c-skill.jpg" data-caption="モチカ — スキルカットイン"><img src="../assets/c-skill.jpg" alt="スキルカットイン — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>スキルカットイン</figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/c-envy.jpg" data-caption="モチカ — ボスカットイン「嫉妬」"><img src="../assets/c-envy.jpg" alt="ボスカットイン「嫉妬」 — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>ボスカットイン「嫉妬」</figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="screens" data-full="../assets/c-wrath.jpg" data-caption="モチカ — ボスカットイン「憤怒」"><img src="../assets/c-wrath.jpg" alt="ボスカットイン「憤怒」 — モチカと七つの菓罪" width="816" height="624" loading="lazy"></button><figcaption>ボスカットイン「憤怒」</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="sub-h reveal"><h3>Steamストア素材</h3><p>レイアウト・ロゴ・構図</p></div>
+        <div class="store-row reveal">
+          <figure><button class="frame" type="button" data-zoom data-group="store" data-full="../assets/s-main-ja.jpg" data-caption="モチカ — メインカプセル"><img src="../assets/s-main-ja.jpg" alt="メインカプセル — モチカと七つの菓罪" loading="lazy"></button><figcaption>メインカプセル <b>1232 × 706</b></figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="store" data-full="../assets/s-keyart.jpg" data-caption="モチカ — キービジュアル（SNS）"><img src="../assets/s-keyart.jpg" alt="キービジュアル（SNS） — モチカと七つの菓罪" loading="lazy"></button><figcaption>キービジュアル（SNS） <b>1200 × 1200</b></figcaption></figure>
+          <figure><button class="frame" type="button" data-zoom data-group="store" data-full="../assets/s-logo.jpg" data-caption="モチカ — 英語ロゴ"><img src="../assets/s-logo.jpg" alt="英語ロゴ — モチカと七つの菓罪" loading="lazy"></button><figcaption>英語ロゴ <b>EN</b></figcaption></figure>
+        </div>
+        <p class="block-note reveal">日英2言語でフルセット制作：メイン・縦型・ライブラリ・ヘッダー・スモールの各カプセル。</p>
+      </div>
+
+      <div class="next frame reveal">
+        <p class="eyebrow">Next</p>
+        <h3>次に改善したいこと</h3>
+        <p>体験版をプレイヤーとして検証し、「行き先に迷う」「戦闘情報が分かりにくい」の2点を発見。スキル説明ボックスとフィールドの目的表示の改善を開発者に提案しました。</p>
+      </div>
+      <p class="credit reveal">ゲーム・シナリオ・キャラクターイラスト：MOCHIKA PROJECT（キャラクターイラストと一部のアイコンは、開発者の方針によりAI生成）。UIデザイン、カットイン・ストア素材のレイアウト、英語ロゴ：Zen。</p>
+    </div>
+  </section>
+
+  <!-- 02 COMMERCIAL -->
+  <section id="commercial" class="section daylight">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-n">02</span>
+        <div>
+          <p class="eyebrow">商業デザイン</p>
+          <h2>広告・メニュー・サイネージ</h2>
+          <p class="jp-sub">Campaigns, menus &amp; signage</p>
+        </div>
+      </div>
+      <p class="lead intro reveal">バー・飲食店・企業向けの5年以上のクライアントワーク。媒体は違っても、ゲームUIと同じ——大事な情報をいちばんに。</p>
+
+      <article class="feature reveal">
+        <header class="feature-head">
+          <h3>Giraffe Japan — 季節のプロジェクション演出</h3>
+          <div><p>店舗の外壁に投影する季節のアートワーク——桜、バレンタイン、紫陽花、1周年。</p><div class="tags"><span>イラスト</span><span>プロジェクション</span><span>2026</span></div></div>
+        </header>
+        <div class="giraffe">
+          <figure class="insitu"><button class="dmat" type="button" data-zoom data-group="giraffe" data-full="../assets/g-insitu.jpg" data-caption="Giraffe Japan — 投影イメージ（紫陽花）"><img src="../assets/g-insitu-t.jpg" alt="投影イメージ（紫陽花）" loading="lazy"></button><figcaption>投影イメージ（紫陽花）</figcaption></figure>
+          <div class="arts">
+            <figure><button class="dmat" type="button" data-zoom data-group="giraffe" data-full="../assets/g-moon.jpg" data-caption="Giraffe Japan — 月と桜（バレンタイン）"><img src="../assets/g-moon-t.jpg" alt="Giraffe Japan — 月と桜（バレンタイン）" loading="lazy"></button><figcaption>月と桜（バレンタイン）</figcaption></figure>
+            <figure><button class="dmat" type="button" data-zoom data-group="giraffe" data-full="../assets/g-sakura.jpg" data-caption="Giraffe Japan — 桜（採用デザイン）"><img src="../assets/g-sakura-t.jpg" alt="Giraffe Japan — 桜（採用デザイン）" loading="lazy"></button><figcaption>桜（採用デザイン）</figcaption></figure>
+            <figure><button class="dmat" type="button" data-zoom data-group="giraffe" data-full="../assets/g-anniv.jpg" data-caption="Giraffe Japan — 1周年記念"><img src="../assets/g-anniv-t.jpg" alt="Giraffe Japan — 1周年記念" loading="lazy"></button><figcaption>1周年記念</figcaption></figure>
+            <figure><button class="dmat" type="button" data-zoom data-group="giraffe" data-full="../assets/g-hydrangea.jpg" data-caption="Giraffe Japan — 紫陽花"><img src="../assets/g-hydrangea-t.jpg" alt="Giraffe Japan — 紫陽花" loading="lazy"></button><figcaption>紫陽花</figcaption></figure>
+          </div>
+        </div>
+      </article>
+
+      <div class="sub-h reveal selected-h"><h3>代表作</h3><p>キャンペーン・イベント・印刷物・メニュー</p></div>
+      <div class="gd-grid">
+        <figure class="gd reveal" data-cat="poster"><button class="mat" type="button" data-zoom data-group="cw-autumn" data-full="../assets/cw-autumn.jpg" data-caption="秋のスイーツビュッフェ — キャンペーン · A0ポスター・サイネージ・SNS · 2026"><img src="../assets/cw-autumn-t.jpg" alt="秋のスイーツビュッフェ" loading="lazy"></button><figcaption><h3>秋のスイーツビュッフェ</h3><p>キャンペーン · A0ポスター・サイネージ・SNS · 2026</p></figcaption><div class="fmts"><small>他3サイズ</small><button class="" type="button" data-zoom data-group="cw-autumn" data-full="../assets/cw-autumn-sns.jpg" data-caption="秋のスイーツビュッフェ — SNS（4:5）"><img src="../assets/cw-autumn-sns-t.jpg" alt="秋のスイーツビュッフェ — SNS（4:5）" loading="lazy"></button><button class="" type="button" data-zoom data-group="cw-autumn" data-full="../assets/cw-autumn-tate.jpg" data-caption="秋のスイーツビュッフェ — 縦型サイネージ"><img src="../assets/cw-autumn-tate-t.jpg" alt="秋のスイーツビュッフェ — 縦型サイネージ" loading="lazy"></button><button class="" type="button" data-zoom data-group="cw-autumn" data-full="../assets/cw-autumn-mon.jpg" data-caption="秋のスイーツビュッフェ — ワイドモニター"><img src="../assets/cw-autumn-mon-t.jpg" alt="秋のスイーツビュッフェ — ワイドモニター" loading="lazy"></button></div></figure>
+        <figure class="gd reveal" data-cat="digital"><button class="mat" type="button" data-zoom data-group="cw-pxrge" data-full="../assets/cw-pxrge.jpg" data-caption="PXRGE TRXXXPER × FUJI TRILL — クラブイベント · SNS・サイネージ · 2026"><img src="../assets/cw-pxrge-t.jpg" alt="PXRGE TRXXXPER × FUJI TRILL" loading="lazy"></button><figcaption><h3>PXRGE TRXXXPER × FUJI TRILL</h3><p>クラブイベント · SNS・サイネージ · 2026</p></figcaption><div class="fmts"><small>他2サイズ</small><button class="" type="button" data-zoom data-group="cw-pxrge" data-full="../assets/cw-pxrge-tate.jpg" data-caption="PXRGE TRXXXPER × FUJI TRILL — 縦型サイネージ"><img src="../assets/cw-pxrge-tate-t.jpg" alt="PXRGE TRXXXPER × FUJI TRILL — 縦型サイネージ" loading="lazy"></button><button class="" type="button" data-zoom data-group="cw-pxrge" data-full="../assets/cw-pxrge-yoko.jpg" data-caption="PXRGE TRXXXPER × FUJI TRILL — 横型スクリーン"><img src="../assets/cw-pxrge-yoko-t.jpg" alt="PXRGE TRXXXPER × FUJI TRILL — 横型スクリーン" loading="lazy"></button></div></figure>
+        <figure class="gd land reveal" data-cat="web"><button class="mat" type="button" data-zoom data-group="cw-bill" data-full="../assets/cw-bill.jpg" data-caption="キャッシュキャノン紙幣 — ノベルティ印刷物 · G2 OSAKA · 2026"><img src="../assets/cw-bill-t.jpg" alt="キャッシュキャノン紙幣" loading="lazy"></button><figcaption><h3>キャッシュキャノン紙幣</h3><p>ノベルティ印刷物 · G2 OSAKA · 2026</p></figcaption><div class="fmts"><small>他1サイズ</small><button class="" type="button" data-zoom data-group="cw-bill" data-full="../assets/cw-bill-back.jpg" data-caption="キャッシュキャノン紙幣 — 裏面"><img src="../assets/cw-bill-back-t.jpg" alt="キャッシュキャノン紙幣 — 裏面" loading="lazy"></button></div></figure>
+        <figure class="gd reveal" data-cat="poster"><button class="mat" type="button" data-zoom data-group="selected" data-full="../assets/rb-alpha.jpg" data-caption="Red Bull ウィンターエディション — A1ポスター · 2025"><img src="../assets/rb-alpha-t.jpg" alt="Red Bull ウィンターエディション" loading="lazy"></button><figcaption><h3>Red Bull ウィンターエディション</h3><p>A1ポスター · 2025</p></figcaption></figure>
+        <figure class="gd reveal" data-cat="menu"><button class="mat" type="button" data-zoom data-group="selected" data-full="../assets/cw-whisky.jpg" data-caption="ジャパニーズウイスキー メニュー — メニュー · 2025"><img src="../assets/cw-whisky-t.jpg" alt="ジャパニーズウイスキー メニュー" loading="lazy"></button><figcaption><h3>ジャパニーズウイスキー メニュー</h3><p>メニュー · 2025</p></figcaption></figure>
+        <figure class="gd reveal" data-cat="poster"><button class="mat" type="button" data-zoom data-group="selected" data-full="../assets/cw-fruit.jpg" data-caption="プレミアム果実ソフト — A1ポスター · 2025"><img src="../assets/cw-fruit-t.jpg" alt="プレミアム果実ソフト" loading="lazy"></button><figcaption><h3>プレミアム果実ソフト</h3><p>A1ポスター · 2025</p></figcaption></figure>
+      </div>
+
+      <div class="archive-toggle">
+        <button type="button" class="btn-ink" data-archive aria-expanded="false" aria-controls="archive" data-open="すべての作品を見る (19)" data-close="アーカイブを閉じる"><span>すべての作品を見る (19)</span></button>
+      </div>
+      <div id="archive" hidden>
+        <div class="filters" role="group" aria-label="作品を絞り込む">
+          <button type="button" data-filter="all" aria-pressed="true">すべて<small>19</small></button><button type="button" data-filter="poster" aria-pressed="false">ポスター・POP<small>5</small></button><button type="button" data-filter="menu" aria-pressed="false">メニュー<small>7</small></button><button type="button" data-filter="digital" aria-pressed="false">デジタル・サイネージ<small>5</small></button><button type="button" data-filter="web" aria-pressed="false">Web・印刷物・グッズ<small>2</small></button>
+        </div>
+        <div class="gd-grid">
+          <figure class="gd reveal" data-cat="menu"><button class="mat" type="button" data-zoom data-group="archive" data-full="../assets/cw-coolish.jpg" data-caption="クーリッシュ フローズンサワー — メニュー · 2026"><img src="../assets/cw-coolish-t.jpg" alt="クーリッシュ フローズンサワー" loading="lazy"></button><figcaption><h3>クーリッシュ フローズンサワー</h3><p>メニュー · 2026</p></figcaption></figure>
+          <figure class="gd flat reveal" data-cat="web"><button class="mat" type="button" data-zoom data-group="archive" data-full="../assets/cw-mascot.jpg" data-caption="BLACK BAMBI キャラクター — キャラクターデザイン · 2026"><img src="../assets/cw-mascot-t.jpg" alt="BLACK BAMBI キャラクター" loading="lazy"></button><figcaption><h3>BLACK BAMBI キャラクター</h3><p>キャラクターデザイン · 2026</p></figcaption></figure>
+          <figure class="gd reveal" data-cat="menu"><button class="mat" type="button" data-zoom data-group="cw-sudachi" data-full="../assets/cw-sudachi.jpg" data-caption="レッドブル フローズンすだち — A4メニュー＋サイネージ · 2026"><img src="../assets/cw-sudachi-t.jpg" alt="レッドブル フローズンすだち" loading="lazy"></button><figcaption><h3>レッドブル フローズンすだち</h3><p>A4メニュー＋サイネージ · 2026</p></figcaption><div class="fmts"><small>他1サイズ</small><button class="" type="button" data-zoom data-group="cw-sudachi" data-full="../assets/cw-sudachi-sign.jpg" data-caption="レッドブル フローズンすだち — サイネージ（16:9）"><img src="../assets/cw-sudachi-sign-t.jpg" alt="レッドブル フローズンすだち — サイネージ（16:9）" loading="lazy"></button></div></figure>
+          <figure class="gd reveal" data-cat="digital"><button class="mat" type="button" data-zoom data-group="archive" data-full="../assets/cw-recruit.jpg" data-caption="スタッフ募集 — SNS · G2 OSAKA · 2026"><img src="../assets/cw-recruit-t.jpg" alt="スタッフ募集" loading="lazy"></button><figcaption><h3>スタッフ募集</h3><p>SNS · G2 OSAKA · 2026</p></figcaption></figure>
+          <figure class="gd land reveal" data-cat="digital"><button class="mat" type="button" data-zoom data-group="archive" data-full="../assets/cw-tsukimi.jpg" data-caption="お月見ショット — バナー · 2026"><img src="../assets/cw-tsukimi-t.jpg" alt="お月見ショット" loading="lazy"></button><figcaption><h3>お月見ショット</h3><p>バナー · 2026</p></figcaption></figure>
+          <figure class="gd reveal" data-cat="digital"><button class="mat" type="button" data-zoom data-group="archive" data-full="../assets/cw-sango.jpg" data-caption="JPNight 掲示板告知 — SNS · 2026"><img src="../assets/cw-sango-t.jpg" alt="JPNight 掲示板告知" loading="lazy"></button><figcaption><h3>JPNight 掲示板告知</h3><p>SNS · 2026</p></figcaption></figure>
+          <figure class="gd reveal" data-cat="poster"><button class="mat" type="button" data-zoom data-group="archive" data-full="../assets/cw-kakigori.jpg" data-caption="かき氷 — ポスター · 2025"><img src="../assets/cw-kakigori-t.jpg" alt="かき氷" loading="lazy"></button><figcaption><h3>かき氷</h3><p>ポスター · 2025</p></figcaption></figure>
+          <figure class="gd reveal" data-cat="poster"><button class="mat" type="button" data-zoom data-group="archive" data-full="../assets/cw-seijin.jpg" data-caption="新成人キャンペーン — キャンペーン · 2026"><img src="../assets/cw-seijin-t.jpg" alt="新成人キャンペーン" loading="lazy"></button><figcaption><h3>新成人キャンペーン</h3><p>キャンペーン · 2026</p></figcaption></figure>
+          <figure class="gd reveal" data-cat="menu"><button class="mat" type="button" data-zoom data-group="archive" data-full="../assets/cw-ferris.jpg" data-caption="ショット観覧車 — メニュー · 2026"><img src="../assets/cw-ferris-t.jpg" alt="ショット観覧車" loading="lazy"></button><figcaption><h3>ショット観覧車</h3><p>メニュー · 2026</p></figcaption></figure>
+          <figure class="gd land reveal" data-cat="digital"><button class="mat" type="button" data-zoom data-group="archive" data-full="../assets/cw-peach.jpg" data-caption="ほろよい ももタワー — サイネージ · 2025"><img src="../assets/cw-peach-t.jpg" alt="ほろよい ももタワー" loading="lazy"></button><figcaption><h3>ほろよい ももタワー</h3><p>サイネージ · 2025</p></figcaption></figure>
+          <figure class="gd reveal" data-cat="poster"><button class="mat" type="button" data-zoom data-group="archive" data-full="../assets/cw-syringe.jpg" data-caption="注射器ドリンク — POP · 2026"><img src="../assets/cw-syringe-t.jpg" alt="注射器ドリンク" loading="lazy"></button><figcaption><h3>注射器ドリンク</h3><p>POP · 2026</p></figcaption></figure>
+          <figure class="gd reveal" data-cat="menu"><button class="mat" type="button" data-zoom data-group="archive" data-full="../assets/cw-vip.jpg" data-caption="VIPセットメニュー — iPadメニュー · 2026"><img src="../assets/cw-vip-t.jpg" alt="VIPセットメニュー" loading="lazy"></button><figcaption><h3>VIPセットメニュー</h3><p>iPadメニュー · 2026</p></figcaption></figure>
+          <figure class="gd reveal" data-cat="poster"><button class="mat" type="button" data-zoom data-group="archive" data-full="../assets/rb-pride.jpg" data-caption="プライド限定企画 — POP · 2026"><img src="../assets/rb-pride-t.jpg" alt="プライド限定企画" loading="lazy"></button><figcaption><h3>プライド限定企画</h3><p>POP · 2026</p></figcaption></figure>
+          <figure class="gd reveal" data-cat="poster"><button class="mat" type="button" data-zoom data-group="archive" data-full="../assets/cw-cats.jpg" data-caption="レッドブル飲み放題 — A4 POP · 2025"><img src="../assets/cw-cats-t.jpg" alt="レッドブル飲み放題" loading="lazy"></button><figcaption><h3>レッドブル飲み放題</h3><p>A4 POP · 2025</p></figcaption></figure>
+          <figure class="gd land reveal" data-cat="digital"><button class="mat" type="button" data-zoom data-group="archive" data-full="../assets/cw-giga.jpg" data-caption="ギガG2倍ドリンク — サイネージ · 2025"><img src="../assets/cw-giga-t.jpg" alt="ギガG2倍ドリンク" loading="lazy"></button><figcaption><h3>ギガG2倍ドリンク</h3><p>サイネージ · 2025</p></figcaption></figure>
+          <figure class="gd reveal" data-cat="menu"><button class="mat" type="button" data-zoom data-group="archive" data-full="../assets/cw-sukiyaki.jpg" data-caption="すき焼き（多言語） — メニュー · 2025"><img src="../assets/cw-sukiyaki-t.jpg" alt="すき焼き（多言語）" loading="lazy"></button><figcaption><h3>すき焼き（多言語）</h3><p>メニュー · 2025</p></figcaption></figure>
+          <figure class="gd reveal" data-cat="menu"><button class="mat" type="button" data-zoom data-group="archive" data-full="../assets/cw-katsuo.jpg" data-caption="かつおのたたき（多言語） — メニュー · 2026"><img src="../assets/cw-katsuo-t.jpg" alt="かつおのたたき（多言語）" loading="lazy"></button><figcaption><h3>かつおのたたき（多言語）</h3><p>メニュー · 2026</p></figcaption></figure>
+          <figure class="gd reveal" data-cat="menu"><button class="mat" type="button" data-zoom data-group="archive" data-full="../assets/cw-shabu.jpg" data-caption="牡蠣エビしゃぶ — メニュー · 2025"><img src="../assets/cw-shabu-t.jpg" alt="牡蠣エビしゃぶ" loading="lazy"></button><figcaption><h3>牡蠣エビしゃぶ</h3><p>メニュー · 2025</p></figcaption></figure>
+          <figure class="gd land reveal" data-cat="web"><button class="mat" type="button" data-zoom data-group="archive" data-full="../assets/cw-towel.jpg" data-caption="キャラクタータオル — グッズ · 2026"><img src="../assets/cw-towel-t.jpg" alt="キャラクタータオル" loading="lazy"></button><figcaption><h3>キャラクタータオル</h3><p>グッズ · 2026</p></figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 ABOUT -->
+  <section id="about" class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-n">03</span>
+        <div>
+          <p class="eyebrow">About <span class="jp"></span></p>
+          <h2>はじめまして、Zenです。<br>プレイヤーが<em>触れる場所</em>を、つくっています。</h2>
+        </div>
+      </div>
+      <div class="about">
+        <div class="reveal">
+          <p class="lead">ソコロブ・エフゲニー（通称 Zen）。ラトビア出身、大阪在住。文部科学省（MEXT）奨学金で来日してデザインを学び、2020年からクライアントワークに携わっています。</p>
+          <p class="lead">『モチカと七つの菓罪』は本業と並行して手がけた初めてのゲームUI。スタイライズされた、キャラクター性の強いアニメ調のゲームに惹かれます。</p>
+          <dl class="facts">
+            <div><dt>拠点</dt><dd>大阪</dd></div>
+            <div><dt>言語</dt><dd>ロシア語・ラトビア語（ネイティブ）／英語（上級）／日本語（中級）</dd></div>
+            <div><dt>ツール</dt><dd>Photoshop・Illustrator・Figma・After Effects・XD／Blender・ZBrush（基礎）</dd></div>
+            <div><dt>資格</dt><dd>Webクリエイター能力認定試験（HTML5）スタンダード（2023年）</dd></div>
+            <div><dt>在留資格</dt><dd>技術・人文知識・国際業務（デザイン職は新たなビザ手続き不要）</dd></div>
+          </dl>
+        </div>
+        <div class="reveal">
+          <h3 class="tl-h">経歴</h3>
+          <ol class="timeline">
+            <li><p class="tl-when">2025 —</p><h4>グラフィックデザイナー／広告プランナー</h4><p class="tl-org">株式会社ENJOY CREATIVE・大阪</p><p class="tl-note">Facebook・TikTok・Instagram広告のデザイン・制作・ディレクション。</p></li>
+            <li><p class="tl-when">2026</p><h4>ゲームUIデザイナー</h4><p class="tl-org">『モチカと七つの菓罪』・RPG</p><p class="tl-note">全画面のゲームUI、カットイン、英語ロゴ、Steamストア素材。</p></li>
+            <li><p class="tl-when">2023 — 2025</p><h4>メディアデザイン学科 グラフィックデザインコース</h4><p class="tl-org">大阪情報コンピュータ専門学校</p><p class="tl-note">Web・グラフィック・キャラクターデザイン、イラストを専攻。文部科学省（MEXT）奨学金で来日。</p></li>
+            <li><p class="tl-when">2020 — 2023</p><h4>フリーランスデザイナー</h4><p class="tl-org">Fiverr・海外クライアント</p><p class="tl-note">ロゴ、イラスト、UI・Webデザインなど20件以上。アニメーション会社からのロゴ制作依頼も。</p></li>
+            <li><p class="tl-when">2019 — 2022</p><h4>アジア研究 学士</h4><p class="tl-org">ラトビア大学</p></li>
+          </ol>
+        </div>
+      </div>
+
+      <div id="contact" class="contact frame reveal">
+        <p class="eyebrow">Contact <span class="jp"></span></p>
+        <h2>一緒に、遊べるものを<br>つくりましょう。</h2>
+        <p>ゲームUIデザイナー職を希望しています（大阪・関西／リモート可）。日本語・英語・ロシア語で対応できます。</p>
+        <div class="contact-actions"><a class="btn btn-primary" href="https://www.vivivit.com/sokorobuefugeni" target="_blank" rel="noopener">Vivivitでプロフィールを見る ↗</a></div>
+        <div class="contact-links">
+          <a href="../Zen_Portfolio_JA.pdf" target="_blank" rel="noopener">PDFポートフォリオ ↓</a>
+          <a href="https://www.vivivit.com/sokorobuefugeni" target="_blank" rel="noopener">Vivivit プロフィール ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <span>© 2026 Zen（ソコロブ・エフゲニー）· 大阪</span>
+    <span class="built"><i class="spark" aria-hidden="true"></i> このサイトは、モチカのUIシステム（配色・書体・✦カーソル）で構築しています。</span>
+    <a href="#top">トップへ ↑</a>
+  </div>
+</footer>
+
+<dialog id="lightbox" aria-label="画像ビューア">
+  <div class="lb-bar">
+    <p id="lb-caption"></p>
+    <div class="lb-ctrl">
+      <button type="button" data-prev aria-label="前へ">‹</button>
+      <span id="lb-count"></span>
+      <button type="button" data-next aria-label="次へ">›</button>
+      <button type="button" data-close>閉じる ×</button>
+    </div>
+  </div>
+  <img id="lb-img" alt="">
+</dialog>
+</body>
+</html>
