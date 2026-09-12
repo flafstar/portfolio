@@ -301,8 +301,8 @@ const MOON = '<svg class="moon" viewBox="0 0 24 24" width="1em" height="1em" ari
 /* ================================================================ WEBSITE */
 
 function site(lang) {
-  const { ja, L, A, x, strip, n2, pad, pinStyle, sv, game, gameFull } = helpers(lang, lang === 'ja' ? '../' : '');
-  const base = ja ? '../' : '';
+  const { ja, L, A, x, strip, n2, pad, pinStyle, sv, game, gameFull } = helpers(lang, lang === 'en' ? '../' : '');
+  const base = lang === 'en' ? '../' : '';
   const zoom = ({ thumb, full, alt, cap, cls = '', group = '', lazy = true, size = '' }) =>
     `<button class="${cls}" type="button" data-zoom${group ? ` data-group="${group}"` : ''} data-full="${full}" data-caption="${x(cap)}"><img src="${thumb}" alt="${x(alt)}"${size}${lazy ? ' loading="lazy"' : ''}></button>`;
   const store = L(T.store);
@@ -337,8 +337,9 @@ function site(lang) {
 <meta property="og:image" content="${A(`s-main-${sv}.jpg`)}">
 <meta property="og:locale" content="${ja ? 'ja_JP' : 'en_US'}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="alternate" hreflang="en" href="${ja ? '../' : './'}">
-<link rel="alternate" hreflang="ja" href="${ja ? './' : 'ja/'}">
+<link rel="alternate" hreflang="en" href="${ja ? 'en/' : './'}">
+<link rel="alternate" hreflang="ja" href="${ja ? './' : '../'}">
+<link rel="alternate" hreflang="x-default" href="${ja ? './' : '../'}">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%2304060c'/%3E%3Cpath fill='%239fd0ff' d='M10.59 2.6A9.5 9.5 0 1 0 21.17 14.5A8 8 0 0 1 10.59 2.6Z'/%3E%3Cpath fill='%239fd0ff' d='M19.5 3C19.7 4.9 20.1 5.3 22 5.5C20.1 5.7 19.7 6.1 19.5 8C19.3 6.1 18.9 5.7 17 5.5C18.9 5.3 19.3 4.9 19.5 3Z'/%3E%3C/svg%3E">
 <link rel="preload" as="image" href="${A('m-battle.jpg')}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -361,7 +362,7 @@ function site(lang) {
       <a href="#commercial">${nav[2]}</a>
       <a href="#about">${nav[3]}</a>
       <div class="lang" aria-label="Language">
-        ${ja ? '<a href="../" lang="en" hreflang="en">EN</a><a aria-current="true" lang="ja">JP</a>' : '<a aria-current="true" lang="en">EN</a><a href="ja/" lang="ja" hreflang="ja">JP</a>'}
+        ${ja ? '<a href="en/" lang="en" hreflang="en">EN</a><a aria-current="true" lang="ja">JP</a>' : '<a aria-current="true" lang="en">EN</a><a href="../" lang="ja" hreflang="ja">JP</a>'}
       </div>
       <a class="nav-cta" href="#contact">${nav[4]}</a>
     </nav>
@@ -750,10 +751,13 @@ ${pages.map((p, i) => `<section class="page ${p.cls}">
 
 /* ================================================================ WRITE */
 
+mkdirSync(new URL('en/', SITE), { recursive: true });
 mkdirSync(new URL('ja/', SITE), { recursive: true });
 mkdirSync(DECK, { recursive: true });
-writeFileSync(new URL('index.html', SITE), site('en'));
-writeFileSync(new URL('ja/index.html', SITE), site('ja'));
+writeFileSync(new URL('index.html', SITE), site('ja'));
+writeFileSync(new URL('en/index.html', SITE), site('en'));
+// old /ja/ address kept alive — it is now the site root.
+writeFileSync(new URL('ja/index.html', SITE), '<!doctype html><meta charset="utf-8"><title>Zen</title><link rel="canonical" href="../"><meta http-equiv="refresh" content="0; url=../"><script>location.replace("../")</script><a href="../">→</a>\n');
 writeFileSync(new URL('en.html', DECK), deck('en'));
 writeFileSync(new URL('ja.html', DECK), deck('ja'));
-console.log('Built v2/index.html, v2/ja/index.html, deck/en.html, deck/ja.html');
+console.log('Built v2/index.html (JA), v2/en/index.html, v2/ja/ redirect, deck/en.html, deck/ja.html');
